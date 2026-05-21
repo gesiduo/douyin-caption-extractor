@@ -3,3 +3,19 @@ __pycache__/
 *.csv
 *.xlsx
 .DS_Store
+
+# Runtime outputs and temporary investigation material
+logs/
+临时问题反馈/
+media/
+audio/
+frames/
+Claude执行任务书*.md
+抖音口播文案提取工具-增强方案.md
+probe_asr.py
+probe_subtitle.py
+
+# Local secrets / environment files
+.env
+.env.*
+*.local
